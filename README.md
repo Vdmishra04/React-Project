@@ -1,6 +1,3 @@
-# React for Beginners
-
-This is a simple React application that fetches movie data from an API and displays it in a user-friendly format. The application uses modern React features such as hooks and the context API.
 
 ## Getting Started
 
@@ -59,22 +56,3 @@ npm run deploy
 - [React Router](https://reactrouter.com/) - For routing
 - [PropTypes](https://www.npmjs.com/package/prop-types) - For type checking
 
-## Contributing
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
-
-## Authors
-
-- **Geoffrey Kim** - _Initial work_ - [mochafreddo](https://github.com/mochafreddo)
-
-See also the list of [contributors](https://github.com/mochafreddo/react-for-beginners/contributors) who participated in this project.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
-
-## Acknowledgments
-
-- Hat tip to anyone whose code was used
-- Inspiration
-- etc
